@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Natura Home – Muebles con alma</title>
+  <title>Natura Home – Furniture with soul</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
@@ -314,7 +314,7 @@
     .mobile-overlay.show { display: block; }
 
     /* ===================================================
-       HERO  — layout contenido dentro del max-width
+       HERO
     =================================================== */
     .hero {
       background: var(--cream);
@@ -375,7 +375,6 @@
 
     .hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
 
-    /* Hero imagen — ocupa la mitad derecha, sale del max-width por la derecha */
     .hero-image-col {
       position: relative;
       animation: heroImageIn 1.2s ease 0.4s both;
@@ -738,12 +737,10 @@
        RESPONSIVE
     =================================================== */
 
-    /* Tablet ancho */
     @media (max-width: 1100px) {
       .products-grid { grid-template-columns: repeat(3, 1fr); }
     }
 
-    /* Tablet */
     @media (max-width: 900px) {
       .header-inner { grid-template-columns: 1fr auto; }
       .main-nav { display: none; }
@@ -778,7 +775,6 @@
       .footer-grid { grid-template-columns: 1fr 1fr; }
     }
 
-    /* Móvil */
     @media (max-width: 600px) {
       .top-bar-inner { gap: 0.8rem; font-size: 0.66rem; }
 
@@ -808,7 +804,6 @@
       .products-grid { grid-template-columns: 1fr; }
     }
 
-    /* Animación carrito */
     @keyframes cartBounce {
       0%   { transform: scale(1); }
       50%  { transform: scale(1.4); }
@@ -826,15 +821,15 @@
       <div class="top-bar-inner">
         <span class="top-bar-item">
           <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          Envío gratuito en pedidos desde 199€
+          Free shipping on orders over €199
         </span>
         <span class="top-bar-item">
           <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-          Pago 100% seguro
+          100% secure payment
         </span>
         <span class="top-bar-item">
           <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-          Atención personalizada · Lun–Vie 9h–19h
+          Personal support · Mon–Fri 9am–7pm
         </span>
       </div>
     </div>
@@ -849,29 +844,29 @@
 
         <a href="index.html" class="logo">
           <span class="logo-name">Natura Home</span>
-          <span class="logo-tagline">Muebles con alma</span>
+          <span class="logo-tagline">Furniture with soul</span>
         </a>
 
-        <nav class="main-nav" aria-label="Navegación principal">
-          <a href="index.html" class="active">Inicio</a>
-          <a href="hogar.html">Hogar</a>
-          <a href="bano.html">Baño</a>
-          <a href="terraza-jardin.html">Terraza y jardín</a>
-          <a href="contacto.html">Contacto</a>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="index.html" class="active">Home</a>
+          <a href="hogar.html">Living</a>
+          <a href="bano.html">Bathroom</a>
+          <a href="terraza-jardin.html">Terrace &amp; Garden</a>
+          <a href="contacto.html">Contact</a>
         </nav>
 
         <div class="header-actions">
-          <button class="header-icon-btn" aria-label="Buscar">
+          <button class="header-icon-btn" aria-label="Search">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
           </button>
-          <button class="header-icon-btn" aria-label="Favoritos">
+          <button class="header-icon-btn" aria-label="Wishlist">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
           </button>
-          <a href="carrito.html" class="header-icon-btn" aria-label="Carrito">
+          <a href="carrito.html" class="header-icon-btn" aria-label="Cart">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
             <span class="cart-count" id="cartCount">0</span>
           </a>
-          <button class="hamburger" id="hamburgerBtn" aria-label="Abrir menú" aria-expanded="false">
+          <button class="hamburger" id="hamburgerBtn" aria-label="Open menu" aria-expanded="false">
             <span></span><span></span><span></span>
           </button>
         </div>
@@ -882,14 +877,14 @@
 
   <!-- Mobile nav -->
   <div class="mobile-overlay" id="mobileOverlay"></div>
-  <nav class="mobile-nav" id="mobileNav" aria-label="Menú móvil">
-    <button class="mobile-nav-close" id="mobileNavClose" aria-label="Cerrar menú">✕</button>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile menu">
+    <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close menu">✕</button>
     <ul>
-      <li><a href="index.html">Inicio</a></li>
-      <li><a href="hogar.html">Hogar</a></li>
-      <li><a href="bano.html">Baño</a></li>
-      <li><a href="terraza-jardin.html">Terraza y jardín</a></li>
-      <li><a href="contacto.html">Contacto</a></li>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="hogar.html">Living</a></li>
+      <li><a href="bano.html">Bathroom</a></li>
+      <li><a href="terraza-jardin.html">Terrace &amp; Garden</a></li>
+      <li><a href="contacto.html">Contact</a></li>
     </ul>
   </nav>
 
@@ -898,32 +893,32 @@
     <!-- ===================================================
          HERO
     =================================================== -->
-    <section class="hero" aria-label="Presentación">
+    <section class="hero" aria-label="Introduction">
       <div class="hero-inner">
 
         <div class="hero-content">
-          <span class="hero-label">Nueva temporada</span>
+          <span class="hero-label">New season</span>
           <h1 class="hero-title">
-            Diseña un hogar con <em>calma</em>,<br>estilo y personalidad
+            Design a home with <em>calm</em>,<br>style and personality
           </h1>
           <p class="hero-subtitle">
-            Muebles seleccionados para crear espacios cálidos, funcionales y elegantes. Cada pieza, pensada para durar.
+            Carefully selected furniture to create warm, functional and elegant spaces. Every piece made to last.
           </p>
           <div class="hero-actions">
-            <a href="hogar.html" class="btn btn-dark">Ver colección</a>
-            <a href="#categorias" class="btn btn-outline">Explorar categorías</a>
+            <a href="hogar.html" class="btn btn-dark">View collection</a>
+            <a href="#categorias" class="btn btn-outline">Explore categories</a>
           </div>
         </div>
 
         <div class="hero-image-col">
           <img
             src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1200&q=85&auto=format&fit=crop"
-            alt="Salón elegante con muebles naturales"
+            alt="Elegant living room with natural furniture"
             loading="eager"
           />
           <div class="hero-badge">
             <div class="hero-badge-num">+400</div>
-            <div class="hero-badge-text">Referencias</div>
+            <div class="hero-badge-text">References</div>
           </div>
         </div>
 
@@ -936,50 +931,50 @@
     <section class="categories" id="categorias">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-label">Nuestros espacios</span>
-          <h2 class="section-title">Explora por categoría</h2>
+          <span class="section-label">Our spaces</span>
+          <h2 class="section-title">Browse by category</h2>
         </div>
         <div class="categories-grid">
 
           <a href="hogar.html" class="category-card reveal reveal-delay-1">
             <img
               src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800&q=80&auto=format&fit=crop"
-              alt="Muebles para el hogar"
+              alt="Living room furniture"
               loading="lazy"
             />
             <div class="category-card-overlay"></div>
             <div class="category-card-body">
-              <h3 class="category-card-title">Hogar</h3>
-              <p class="category-card-desc">Sofás, estanterías, mesas y todo lo que necesita tu espacio vital.</p>
-              <span class="category-card-link">Ver categoría</span>
+              <h3 class="category-card-title">Living</h3>
+              <p class="category-card-desc">Sofas, shelving, tables and everything your living space needs.</p>
+              <span class="category-card-link">View category</span>
             </div>
           </a>
 
           <a href="bano.html" class="category-card reveal reveal-delay-2">
             <img
               src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=800&q=80&auto=format&fit=crop"
-              alt="Muebles para el baño"
+              alt="Bathroom furniture"
               loading="lazy"
             />
             <div class="category-card-overlay"></div>
             <div class="category-card-body">
-              <h3 class="category-card-title">Baño</h3>
-              <p class="category-card-desc">Muebles de baño con materiales resistentes y diseño sereno.</p>
-              <span class="category-card-link">Ver categoría</span>
+              <h3 class="category-card-title">Bathroom</h3>
+              <p class="category-card-desc">Bathroom furniture crafted from durable materials with a serene design.</p>
+              <span class="category-card-link">View category</span>
             </div>
           </a>
 
           <a href="terraza-jardin.html" class="category-card reveal reveal-delay-3">
             <img
               src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?w=800&q=80&auto=format&fit=crop"
-              alt="Muebles para terraza y jardín"
+              alt="Terrace and garden furniture"
               loading="lazy"
             />
             <div class="category-card-overlay"></div>
             <div class="category-card-body">
-              <h3 class="category-card-title">Terraza y jardín</h3>
-              <p class="category-card-desc">Colecciones para disfrutar el exterior con estilo mediterráneo.</p>
-              <span class="category-card-link">Ver categoría</span>
+              <h3 class="category-card-title">Terrace &amp; Garden</h3>
+              <p class="category-card-desc">Collections to enjoy the outdoors in Mediterranean style.</p>
+              <span class="category-card-link">View category</span>
             </div>
           </a>
 
@@ -993,146 +988,146 @@
     <section class="products" id="destacados">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-label">Selección</span>
-          <h2 class="section-title">Productos destacados</h2>
+          <span class="section-label">Selection</span>
+          <h2 class="section-title">Featured products</h2>
         </div>
         <div class="products-grid">
 
           <article class="product-card reveal reveal-delay-1">
             <div class="product-img-wrap">
-              <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&q=80&auto=format&fit=crop&crop=center" alt="Sofá modular beige" loading="lazy" />
-              <span class="product-badge">Nuevo</span>
-              <button class="product-wishlist" aria-label="Favoritos">
+              <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&q=80&auto=format&fit=crop&crop=center" alt="Beige modular sofa" loading="lazy" />
+              <span class="product-badge">New</span>
+              <button class="product-wishlist" aria-label="Wishlist">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
               </button>
             </div>
             <div class="product-body">
-              <p class="product-cat">Hogar</p>
-              <h3 class="product-name">Sofá modular beige</h3>
+              <p class="product-cat">Living</p>
+              <h3 class="product-name">Beige modular sofa</h3>
               <div class="product-footer">
-                <span class="product-price">1.249€</span>
-                <button class="add-cart-btn" data-product="Sofá modular beige">Añadir</button>
+                <span class="product-price">€1,249</span>
+                <button class="add-cart-btn" data-product="Beige modular sofa">Add</button>
               </div>
             </div>
           </article>
 
           <article class="product-card reveal reveal-delay-2">
             <div class="product-img-wrap">
-              <img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=600&q=80&auto=format&fit=crop" alt="Mesa de centro de madera" loading="lazy" />
-              <button class="product-wishlist" aria-label="Favoritos">
+              <img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=600&q=80&auto=format&fit=crop" alt="Wooden coffee table" loading="lazy" />
+              <button class="product-wishlist" aria-label="Wishlist">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
               </button>
             </div>
             <div class="product-body">
-              <p class="product-cat">Hogar</p>
-              <h3 class="product-name">Mesa de centro de madera</h3>
+              <p class="product-cat">Living</p>
+              <h3 class="product-name">Wooden coffee table</h3>
               <div class="product-footer">
-                <span class="product-price">349€</span>
-                <button class="add-cart-btn" data-product="Mesa de centro">Añadir</button>
+                <span class="product-price">€349</span>
+                <button class="add-cart-btn" data-product="Coffee table">Add</button>
               </div>
             </div>
           </article>
 
           <article class="product-card reveal reveal-delay-3">
             <div class="product-img-wrap">
-              <img src="https://images.unsplash.com/photo-1506439773649-6e0eb8cfb237?w=600&q=80&auto=format&fit=crop" alt="Estantería minimalista" loading="lazy" />
-              <button class="product-wishlist" aria-label="Favoritos">
+              <img src="https://images.unsplash.com/photo-1506439773649-6e0eb8cfb237?w=600&q=80&auto=format&fit=crop" alt="Minimalist shelving unit" loading="lazy" />
+              <button class="product-wishlist" aria-label="Wishlist">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
               </button>
             </div>
             <div class="product-body">
-              <p class="product-cat">Hogar</p>
-              <h3 class="product-name">Estantería minimalista</h3>
+              <p class="product-cat">Living</p>
+              <h3 class="product-name">Minimalist shelving unit</h3>
               <div class="product-footer">
-                <span class="product-price">289€</span>
-                <button class="add-cart-btn" data-product="Estantería minimalista">Añadir</button>
+                <span class="product-price">€289</span>
+                <button class="add-cart-btn" data-product="Minimalist shelving unit">Add</button>
               </div>
             </div>
           </article>
 
           <article class="product-card reveal reveal-delay-4">
             <div class="product-img-wrap">
-              <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80&auto=format&fit=crop" alt="Mueble bajo para TV" loading="lazy" />
+              <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80&auto=format&fit=crop" alt="Low TV unit" loading="lazy" />
               <span class="product-badge">Bestseller</span>
-              <button class="product-wishlist" aria-label="Favoritos">
+              <button class="product-wishlist" aria-label="Wishlist">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
               </button>
             </div>
             <div class="product-body">
-              <p class="product-cat">Hogar</p>
-              <h3 class="product-name">Mueble bajo para TV</h3>
+              <p class="product-cat">Living</p>
+              <h3 class="product-name">Low TV unit</h3>
               <div class="product-footer">
-                <span class="product-price">395€</span>
-                <button class="add-cart-btn" data-product="Mueble TV">Añadir</button>
+                <span class="product-price">€395</span>
+                <button class="add-cart-btn" data-product="TV unit">Add</button>
               </div>
             </div>
           </article>
 
           <article class="product-card reveal reveal-delay-1">
             <div class="product-img-wrap">
-              <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=600&q=80&auto=format&fit=crop" alt="Mueble lavabo natural" loading="lazy" />
-              <button class="product-wishlist" aria-label="Favoritos">
+              <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=600&q=80&auto=format&fit=crop" alt="Natural bathroom vanity" loading="lazy" />
+              <button class="product-wishlist" aria-label="Wishlist">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
               </button>
             </div>
             <div class="product-body">
-              <p class="product-cat">Baño</p>
-              <h3 class="product-name">Mueble lavabo natural</h3>
+              <p class="product-cat">Bathroom</p>
+              <h3 class="product-name">Natural bathroom vanity</h3>
               <div class="product-footer">
-                <span class="product-price">520€</span>
-                <button class="add-cart-btn" data-product="Mueble lavabo">Añadir</button>
+                <span class="product-price">€520</span>
+                <button class="add-cart-btn" data-product="Bathroom vanity">Add</button>
               </div>
             </div>
           </article>
 
           <article class="product-card reveal reveal-delay-2">
             <div class="product-img-wrap">
-              <img src="https://images.unsplash.com/photo-1564540586988-aa4e53c3d799?w=600&q=80&auto=format&fit=crop" alt="Espejo redondo de baño" loading="lazy" />
-              <span class="product-badge">Nuevo</span>
-              <button class="product-wishlist" aria-label="Favoritos">
+              <img src="https://images.unsplash.com/photo-1564540586988-aa4e53c3d799?w=600&q=80&auto=format&fit=crop" alt="Round bathroom mirror" loading="lazy" />
+              <span class="product-badge">New</span>
+              <button class="product-wishlist" aria-label="Wishlist">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
               </button>
             </div>
             <div class="product-body">
-              <p class="product-cat">Baño</p>
-              <h3 class="product-name">Espejo redondo de baño</h3>
+              <p class="product-cat">Bathroom</p>
+              <h3 class="product-name">Round bathroom mirror</h3>
               <div class="product-footer">
-                <span class="product-price">175€</span>
-                <button class="add-cart-btn" data-product="Espejo baño">Añadir</button>
+                <span class="product-price">€175</span>
+                <button class="add-cart-btn" data-product="Bathroom mirror">Add</button>
               </div>
             </div>
           </article>
 
           <article class="product-card reveal reveal-delay-3">
             <div class="product-img-wrap">
-              <img src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?w=600&q=80&auto=format&fit=crop" alt="Set de terraza en ratán" loading="lazy" />
-              <button class="product-wishlist" aria-label="Favoritos">
+              <img src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?w=600&q=80&auto=format&fit=crop" alt="Rattan terrace set" loading="lazy" />
+              <button class="product-wishlist" aria-label="Wishlist">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
               </button>
             </div>
             <div class="product-body">
-              <p class="product-cat">Terraza y jardín</p>
-              <h3 class="product-name">Set de terraza en ratán</h3>
+              <p class="product-cat">Terrace &amp; Garden</p>
+              <h3 class="product-name">Rattan terrace set</h3>
               <div class="product-footer">
-                <span class="product-price">698€</span>
-                <button class="add-cart-btn" data-product="Set ratán terraza">Añadir</button>
+                <span class="product-price">€698</span>
+                <button class="add-cart-btn" data-product="Rattan terrace set">Add</button>
               </div>
             </div>
           </article>
 
           <article class="product-card reveal reveal-delay-4">
             <div class="product-img-wrap">
-              <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=600&q=80&auto=format&fit=crop" alt="Mesa auxiliar exterior" loading="lazy" />
-              <button class="product-wishlist" aria-label="Favoritos">
+              <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=600&q=80&auto=format&fit=crop" alt="Outdoor side table" loading="lazy" />
+              <button class="product-wishlist" aria-label="Wishlist">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
               </button>
             </div>
             <div class="product-body">
-              <p class="product-cat">Terraza y jardín</p>
-              <h3 class="product-name">Mesa auxiliar exterior</h3>
+              <p class="product-cat">Terrace &amp; Garden</p>
+              <h3 class="product-name">Outdoor side table</h3>
               <div class="product-footer">
-                <span class="product-price">219€</span>
-                <button class="add-cart-btn" data-product="Mesa auxiliar exterior">Añadir</button>
+                <span class="product-price">€219</span>
+                <button class="add-cart-btn" data-product="Outdoor side table">Add</button>
               </div>
             </div>
           </article>
@@ -1147,38 +1142,38 @@
     <section class="ambientes">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-label">Inspiración</span>
-          <h2 class="section-title">Colecciones para cada espacio</h2>
+          <span class="section-label">Inspiration</span>
+          <h2 class="section-title">Collections for every space</h2>
         </div>
         <div class="ambientes-grid">
 
           <a href="hogar.html" class="ambiente-card reveal reveal-delay-1">
-            <img src="https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?w=900&q=80&auto=format&fit=crop" alt="Salón natural" loading="lazy" />
+            <img src="https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?w=900&q=80&auto=format&fit=crop" alt="Natural living room" loading="lazy" />
             <div class="ambiente-overlay"></div>
             <div class="ambiente-body">
-              <h3 class="ambiente-title">Salón natural</h3>
-              <p class="ambiente-text">Materiales orgánicos, texturas cálidas y luz tamizada para un salón que relaja.</p>
-              <span class="ambiente-link">Explorar</span>
+              <h3 class="ambiente-title">Natural living room</h3>
+              <p class="ambiente-text">Organic materials, warm textures and soft light for a living room that truly relaxes.</p>
+              <span class="ambiente-link">Explore</span>
             </div>
           </a>
 
           <a href="bano.html" class="ambiente-card reveal reveal-delay-2">
-            <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=800&q=80&auto=format&fit=crop&crop=top" alt="Baño sereno" loading="lazy" />
+            <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=800&q=80&auto=format&fit=crop&crop=top" alt="Serene bathroom" loading="lazy" />
             <div class="ambiente-overlay"></div>
             <div class="ambiente-body">
-              <h3 class="ambiente-title">Baño sereno</h3>
-              <p class="ambiente-text">Sencillez y calidad para transformar tu baño en un espacio de bienestar.</p>
-              <span class="ambiente-link">Ver colección</span>
+              <h3 class="ambiente-title">Serene bathroom</h3>
+              <p class="ambiente-text">Simplicity and quality to transform your bathroom into a wellness retreat.</p>
+              <span class="ambiente-link">View collection</span>
             </div>
           </a>
 
           <a href="terraza-jardin.html" class="ambiente-card reveal reveal-delay-3">
-            <img src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?w=800&q=80&auto=format&fit=crop&crop=bottom" alt="Exterior mediterráneo" loading="lazy" />
+            <img src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?w=800&q=80&auto=format&fit=crop&crop=bottom" alt="Mediterranean outdoor space" loading="lazy" />
             <div class="ambiente-overlay"></div>
             <div class="ambiente-body">
-              <h3 class="ambiente-title">Exterior mediterráneo</h3>
-              <p class="ambiente-text">Pensada para disfrutar al aire libre durante todo el año.</p>
-              <span class="ambiente-link">Ver colección</span>
+              <h3 class="ambiente-title">Mediterranean outdoor</h3>
+              <p class="ambiente-text">Designed to be enjoyed outside all year long.</p>
+              <span class="ambiente-link">View collection</span>
             </div>
           </a>
 
@@ -1196,29 +1191,29 @@
             <div class="benefit-icon">
               <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8h4l3 5v3h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
             </div>
-            <h3 class="benefit-title">Entrega cuidada</h3>
-            <p class="benefit-text">Empaquetamos con mimo cada pedido y lo entregamos en la puerta de tu hogar.</p>
+            <h3 class="benefit-title">Careful delivery</h3>
+            <p class="benefit-text">We pack every order with care and deliver it right to your door.</p>
           </div>
           <div class="benefit-item reveal reveal-delay-2">
             <div class="benefit-icon">
               <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
             </div>
-            <h3 class="benefit-title">Pago seguro</h3>
-            <p class="benefit-text">Todas las transacciones están protegidas con cifrado SSL de última generación.</p>
+            <h3 class="benefit-title">Secure payment</h3>
+            <p class="benefit-text">All transactions are protected with the latest SSL encryption technology.</p>
           </div>
           <div class="benefit-item reveal reveal-delay-3">
             <div class="benefit-icon">
               <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
             </div>
-            <h3 class="benefit-title">Materiales seleccionados</h3>
-            <p class="benefit-text">Solo trabajamos con fabricantes que garantizan durabilidad y respeto al medioambiente.</p>
+            <h3 class="benefit-title">Curated materials</h3>
+            <p class="benefit-text">We only work with manufacturers who guarantee durability and environmental responsibility.</p>
           </div>
           <div class="benefit-item reveal reveal-delay-4">
             <div class="benefit-icon">
               <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
             </div>
-            <h3 class="benefit-title">Atención personalizada</h3>
-            <p class="benefit-text">Nuestro equipo te asesora en cada paso para que aciertes con tu elección.</p>
+            <h3 class="benefit-title">Personal support</h3>
+            <p class="benefit-text">Our team guides you every step of the way so you always make the right choice.</p>
           </div>
         </div>
       </div>
@@ -1230,44 +1225,44 @@
     <section class="blog">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-label">Ideas y consejos</span>
-          <h2 class="section-title">Inspiración para tu hogar</h2>
+          <span class="section-label">Ideas &amp; tips</span>
+          <h2 class="section-title">Inspiration for your home</h2>
         </div>
         <div class="blog-grid">
 
           <article class="blog-card reveal reveal-delay-1">
             <div class="blog-img-wrap">
-              <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=700&q=80&auto=format&fit=crop" alt="Salón pequeño" loading="lazy" />
+              <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=700&q=80&auto=format&fit=crop" alt="Small living room" loading="lazy" />
             </div>
             <div class="blog-body">
-              <p class="blog-tag">Hogar · Decoración</p>
-              <h3 class="blog-title">Cómo elegir muebles para un salón pequeño</h3>
-              <p class="blog-excerpt">Trucos y criterios para ganar espacio visual sin renunciar a la funcionalidad ni al estilo.</p>
-              <a href="blog-salon.html" class="blog-link">Leer más</a>
+              <p class="blog-tag">Living · Decor</p>
+              <h3 class="blog-title">How to choose furniture for a small living room</h3>
+              <p class="blog-excerpt">Tips and criteria for gaining visual space without sacrificing functionality or style.</p>
+              <a href="blog-salon.html" class="blog-link">Read more</a>
             </div>
           </article>
 
           <article class="blog-card reveal reveal-delay-2">
             <div class="blog-img-wrap">
-              <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=700&q=80&auto=format&fit=crop" alt="Baño renovado" loading="lazy" />
+              <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=700&q=80&auto=format&fit=crop" alt="Renovated bathroom" loading="lazy" />
             </div>
             <div class="blog-body">
-              <p class="blog-tag">Baño · Bienestar</p>
-              <h3 class="blog-title">Ideas para transformar tu baño en un oasis</h3>
-              <p class="blog-excerpt">Pequeños cambios con gran impacto: materiales, colores y piezas clave para un baño con personalidad.</p>
-              <a href="blog-bano.html" class="blog-link">Leer más</a>
+              <p class="blog-tag">Bathroom · Wellness</p>
+              <h3 class="blog-title">Ideas to transform your bathroom into an oasis</h3>
+              <p class="blog-excerpt">Small changes with a big impact: materials, colours and key pieces for a bathroom full of character.</p>
+              <a href="blog-bano.html" class="blog-link">Read more</a>
             </div>
           </article>
 
           <article class="blog-card reveal reveal-delay-3">
             <div class="blog-img-wrap">
-              <img src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?w=700&q=80&auto=format&fit=crop" alt="Terraza exterior" loading="lazy" />
+              <img src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?w=700&q=80&auto=format&fit=crop" alt="Outdoor terrace" loading="lazy" />
             </div>
             <div class="blog-body">
-              <p class="blog-tag">Exterior · Jardín</p>
-              <h3 class="blog-title">Claves para preparar tu terraza esta temporada</h3>
-              <p class="blog-excerpt">Guía práctica para elegir muebles de exterior que resistan bien y luzcan todavía mejor.</p>
-              <a href="blog-terraza.html" class="blog-link">Leer más</a>
+              <p class="blog-tag">Outdoor · Garden</p>
+              <h3 class="blog-title">Key tips for preparing your terrace this season</h3>
+              <p class="blog-excerpt">A practical guide to choosing outdoor furniture that holds up beautifully and looks even better.</p>
+              <a href="blog-terraza.html" class="blog-link">Read more</a>
             </div>
           </article>
 
@@ -1278,23 +1273,23 @@
     <!-- ===================================================
          CTA BANNER
     =================================================== -->
-    <section class="cta-banner" aria-label="Llamada a la acción">
+    <section class="cta-banner" aria-label="Call to action">
       <div class="cta-banner-bg">
         <img
           src="https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?w=1600&q=80&auto=format&fit=crop"
-          alt="Ambiente de hogar elegante"
+          alt="Elegant home interior"
           loading="lazy"
         />
       </div>
       <div class="container reveal">
         <h2 class="cta-banner-title">
-          Renueva tus espacios con muebles<br>
-          <em style="font-style:italic">pensados para durar</em>
+          Refresh your spaces with furniture<br>
+          <em style="font-style:italic">made to last</em>
         </h2>
         <p class="cta-banner-sub">
-          Nuevas colecciones disponibles. Encuentra tu próxima pieza favorita.
+          New collections now available. Find your next favourite piece.
         </p>
-        <a href="hogar.html" class="btn btn-light">Descubrir novedades</a>
+        <a href="hogar.html" class="btn btn-light">Discover new arrivals</a>
       </div>
     </section>
 
@@ -1303,17 +1298,17 @@
   <!-- ===================================================
        FOOTER
   =================================================== -->
-  <footer class="site-footer" aria-label="Pie de página">
+  <footer class="site-footer" aria-label="Footer">
     <div class="container">
       <div class="footer-grid">
 
         <div class="footer-brand">
           <a href="index.html" class="logo">
             <span class="logo-name">Natura Home</span>
-            <span class="logo-tagline">Muebles con alma</span>
+            <span class="logo-tagline">Furniture with soul</span>
           </a>
           <p class="footer-brand-desc">
-            Tienda de muebles artesanales y de diseño. Seleccionamos cada pieza para que encuentres el equilibrio entre belleza, calidad y funcionalidad.
+            A store for artisan and designer furniture. We handpick every piece so you can find the perfect balance between beauty, quality and functionality.
           </p>
           <div class="footer-social">
             <a href="#" aria-label="Instagram">
@@ -1329,28 +1324,28 @@
         </div>
 
         <div>
-          <p class="footer-col-title">Tienda</p>
+          <p class="footer-col-title">Shop</p>
           <nav class="footer-links">
-            <a href="index.html">Inicio</a>
-            <a href="hogar.html">Hogar</a>
-            <a href="bano.html">Baño</a>
-            <a href="terraza-jardin.html">Terraza y jardín</a>
-            <a href="contacto.html">Contacto</a>
+            <a href="index.html">Home</a>
+            <a href="hogar.html">Living</a>
+            <a href="bano.html">Bathroom</a>
+            <a href="terraza-jardin.html">Terrace &amp; Garden</a>
+            <a href="contacto.html">Contact</a>
           </nav>
         </div>
 
         <div>
-          <p class="footer-col-title">Ayuda</p>
+          <p class="footer-col-title">Help</p>
           <nav class="footer-links">
-            <a href="#">Envíos y plazos</a>
-            <a href="#">Devoluciones</a>
-            <a href="#">Garantía</a>
-            <a href="#">Preguntas frecuentes</a>
+            <a href="#">Shipping &amp; delivery</a>
+            <a href="#">Returns</a>
+            <a href="#">Warranty</a>
+            <a href="#">FAQ</a>
           </nav>
         </div>
 
         <div>
-          <p class="footer-col-title">Contacto</p>
+          <p class="footer-col-title">Contact</p>
           <div class="footer-contact-item">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
             <span>hola@naturahome.es</span>
@@ -1361,18 +1356,18 @@
           </div>
           <div class="footer-contact-item">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-            <span>Lun–Vie · 9h – 19h</span>
+            <span>Mon–Fri · 9am – 7pm</span>
           </div>
         </div>
 
       </div>
 
       <div class="footer-bottom">
-        <span>© 2025 Natura Home · Todos los derechos reservados</span>
+        <span>© 2025 Natura Home · All rights reserved</span>
         <span>
-          <a href="#" style="color:inherit;text-decoration:underline">Aviso legal</a>
+          <a href="#" style="color:inherit;text-decoration:underline">Legal notice</a>
           &nbsp;·&nbsp;
-          <a href="#" style="color:inherit;text-decoration:underline">Privacidad</a>
+          <a href="#" style="color:inherit;text-decoration:underline">Privacy policy</a>
         </span>
       </div>
     </div>
@@ -1423,7 +1418,7 @@
         cartCount.classList.add('show');
 
         const original = btn.textContent;
-        btn.textContent = '✓ Añadido';
+        btn.textContent = '✓ Added';
         btn.classList.add('added');
         btn.disabled = true;
         setTimeout(() => {
